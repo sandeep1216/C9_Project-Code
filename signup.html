@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="signup.css" />
+</head>
+<body>
+
+  <!-- Dark Mode Toggle -->
+  <button id="themeToggle" class="theme-toggle">🌙</button>
+
+  <div class="signup-container">
+    <h2>Create Account ✨</h2>
+    <p>Join us to continue</p>
+
+    <form id="signupForm">
+      <div class="input-group">
+        <input type="text" required />
+        <label>Full Name</label>
+      </div>
+
+      <div class="input-group">
+        <input type="email" required />
+        <label>Email</label>
+      </div>
+
+      <div class="input-group password-group">
+        <input type="password" id="password" required />
+        <label>Password</label>
+        <span class="toggle-password" onclick="togglePassword()">👁️</span>
+      </div>
+
+      <div class="input-group password-group">
+        <input type="password" id="confirmPassword" required />
+        <label>Confirm Password</label>
+        <span class="toggle-password" onclick="toggleConfirmPassword()">👁️</span>
+      </div>
+
+      <button type="submit">Sign Up</button>
+
+      <div class="links">
+        <a href="login.html">Already have an account?</a>
+      </div>
+    </form>
+  </div>
+
+  <script src="signup.js"></script>
+</body>
+</html>
